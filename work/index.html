@@ -89,7 +89,7 @@ section[id],article[id]{scroll-margin-top:24px}
 @media (max-width:640px){
  .top-role{display:none}
  .top-nav{gap:14px;font-size:8px}
- .hero{padding:40px 0 48px}
+ .hero{padding:64px 0 40px}
  .intro{font-size:17px;line-height:1.6}
  .hero-links{gap:14px}
  .project{grid-template-columns:40px 1fr;gap:14px;padding:28px 0 32px}
@@ -100,6 +100,7 @@ section[id],article[id]{scroll-margin-top:24px}
  .contact-links{flex-direction:column;align-items:flex-start}
  footer.site-foot .wrap{flex-direction:column;gap:8px}
 }
+@media (max-width:480px){.hero h1 br{display:none}.hero h1{margin:18px 0}.hero{padding-top:56px}.site-top .wrap{flex-wrap:wrap;row-gap:12px;padding-bottom:4px}.top-right{flex-basis:100%}.top-nav{flex:1;justify-content:space-between;gap:8px;font-size:9px}.top-nav a{min-height:40px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
@@ -114,6 +115,7 @@ section[id],article[id]{scroll-margin-top:24px}
       <nav class="top-nav" aria-label="Page navigation">
         <a href="#work">Work</a>
         <a href="#about">About</a>
+        <a href="/services/">Services</a>
         <a href="#contact">Connect</a>
       </nav>
       <span class="top-role">Frontend engineer · Kerala, India</span>
@@ -125,7 +127,7 @@ section[id],article[id]{scroll-margin-top:24px}
   <section class="hero">
     <div class="wrap">
       <p class="eyebrow">Mohamed Rafeeh Ibrahim / Frontend engineer</p>
-      <h1>Some things are<br />built to be found<span class="dot">.</span></h1>
+      <h1>Some things are <br />built to be found<span class="dot">.</span></h1>
       <p class="intro">I build the interfaces behind real work. Design systems, learning platforms and complex operational tools.</p>
       <p class="stack">React <span>+</span> TypeScript <span>+</span> Next.js</p>
       <div class="hero-links">
