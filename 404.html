@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Not found · pomagom</title>
+<meta name="robots" content="noindex" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<style>
+@font-face{font-family:"Press Start 2P";src:url(/assets/press-start-2p-latin-_wFEWmAB.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"VT323";src:url(/assets/vt323-latin-wDgJuOC9.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{--paper:#ffffff;--ink:#171717;--gray:#8a8a84;--px:"Press Start 2P","Courier New",monospace;--term:"VT323","Courier New",monospace}
+*{box-sizing:border-box}
+::selection{background:var(--ink);color:var(--paper)}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:20px;font-family:var(--term);font-size:19px}
+@media (min-width:768px){body{padding:24px 32px 40px;font-size:21px}}
+header{border-top:2px solid var(--ink);padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+header a{display:block;color:var(--ink)}
+header svg{display:block;height:28px;width:auto}
+header span{color:var(--gray);font-size:17px;text-align:right}
+main{margin:auto 0}
+h1{font-family:var(--px);font-weight:400;font-size:clamp(22px,5.2vw,54px);line-height:1.55;text-transform:uppercase;margin:0 0 20px}
+.caret{display:inline-block;width:.55em;height:.875em;margin-left:.18em;background:var(--ink);transform:translateY(-.125em);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.caret{animation:none}}
+p{margin:0 0 28px;color:var(--gray);max-width:52ch}
+nav{display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center}
+.btn{font-family:var(--px);font-size:11px;line-height:1;color:var(--ink);background:var(--paper);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:13px 16px 11px;text-decoration:none;display:inline-block;transition:transform .1s steps(2),box-shadow .1s steps(2)}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.link{color:var(--ink);text-decoration:underline;text-decoration-style:dashed;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+</style>
+</head>
+<body>
+<header>
+  <a href="/" aria-label="pomagom home"><svg viewBox="0 0 535 150" role="img" aria-hidden="true" shape-rendering="crispEdges" fill="currentColor"><rect x="0" y="0" width="15" height="150"/><rect x="130" y="0" width="15" height="150"/><rect x="260" y="0" width="15" height="150"/><rect x="390" y="0" width="15" height="150"/><rect x="520" y="0" width="15" height="150"/><rect x="165" y="70" width="75" height="10"/><rect x="35" y="52.5" width="75" height="10"/><rect x="295" y="70" width="75" height="10"/><rect x="295" y="100" width="75" height="10"/><rect x="165" y="100" width="75" height="10"/><rect x="35" y="87.5" width="75" height="10"/><rect x="295" y="40" width="75" height="10"/><rect x="165" y="40" width="75" height="10"/><rect x="425" y="70" width="75" height="10"/></svg></a>
+  <span>404 · not found</span>
+</header>
+<main>
+  <h1>Nothing to find here<span class="caret" aria-hidden="true"></span></h1>
+  <p>Good instinct to look, though. This page doesn't exist. The five keys are all on the homepage.</p>
+  <nav>
+    <a class="btn" href="/">Back to the vault</a>
+    <a class="link" href="/work/">or see the work →</a>
+  </nav>
+</main>
+</body>
+</html>
