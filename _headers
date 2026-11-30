@@ -1,0 +1,10 @@
+# Cloudflare cache rules (GitHub Pages ignores this file).
+# Vite gives built files in /assets/ a content hash in their name, so a file's
+# contents never change without its name changing: cache them for a year.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# mode-switch.js lives in /assets/ but keeps a fixed name, so it must revalidate.
+/assets/mode-switch.js
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
